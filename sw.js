@@ -6,7 +6,7 @@
 //
 // VERSION is stamped automatically by publish.ps1 on every publish. A new
 // version makes the phone install this worker fresh and throw away old copies.
-const VERSION = '20261204-211530';
+const VERSION = '20261204-212834';
 const CACHE = 'paws-play-town-' + VERSION;
 
 // The page itself + the icon/manifest, so the app opens offline straight away.
