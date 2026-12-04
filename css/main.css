@@ -19,12 +19,13 @@ canvas#game { display: block; position: fixed; left: 0; top: 0; touch-action: no
 .settings .grown-area, .settings .confirm { display: flex; gap: 14px; }
 .settings .confirm { position: absolute; inset: 0; background: rgba(255,248,234,0.96); border-radius: 28px; align-items: center; justify-content: center; }
 /* start screen */
-.title { position: fixed; top: 0; bottom: 0; left: -300px; right: -300px; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3vh; background: radial-gradient(circle at 50% 40%, #fff8ea 0%, #f3e3c8 70%, #e9cfa6 100%); touch-action: none; user-select: none; }
+.title { position: fixed; top: 0; bottom: 0; left: -300px; right: -300px; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2vh; background: radial-gradient(circle at 50% 40%, #fff8ea 0%, #f3e3c8 70%, #e9cfa6 100%); touch-action: none; user-select: none; }
 .title-name { font: 800 min(9vh, 64px)/1.1 "Trebuchet MS", "Segoe UI", sans-serif; color: #6b3f2a; text-shadow: 0 4px 0 #fff, 0 6px 0 rgba(107,63,42,0.25); letter-spacing: 0.02em; text-align: center; }
+.title-logo { height: min(38vh, 300px); max-width: 80vw; object-fit: contain; pointer-events: none; filter: drop-shadow(0 6px 0 rgba(107,63,42,0.18)); }
 .title-friends { display: flex; align-items: flex-end; gap: 2vh; }
-.title-friends .friend { height: min(30vh, 220px); animation: bob 2.4s ease-in-out infinite; pointer-events: none; }
-.title-friends .friend.small { height: min(22vh, 160px); animation-delay: -1.2s; }
-.title-play { width: min(24vh, 170px); height: min(24vh, 170px); border-radius: 50%; border: 8px solid #6b3f2a; background: #5ad17b; box-shadow: 0 8px 0 #3a9a55; cursor: pointer; position: relative; animation: pulse 1.6s ease-in-out infinite; touch-action: none; }
+.title-friends .friend { height: min(24vh, 180px); animation: bob 2.4s ease-in-out infinite; pointer-events: none; }
+.title-friends .friend.small { height: min(18vh, 130px); animation-delay: -1.2s; }
+.title-play { width: min(20vh, 150px); height: min(20vh, 150px); border-radius: 50%; border: 8px solid #6b3f2a; background: #5ad17b; box-shadow: 0 8px 0 #3a9a55; cursor: pointer; position: relative; animation: pulse 1.6s ease-in-out infinite; touch-action: none; }
 .title-play span { position: absolute; left: 38%; top: 26%; width: 0; height: 0; border-top: min(6vh, 42px) solid transparent; border-bottom: min(6vh, 42px) solid transparent; border-left: min(9vh, 64px) solid #fff; }
 @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2vh); } }
 @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
@@ -37,3 +38,11 @@ canvas#game { display: block; position: fixed; left: 0; top: 0; touch-action: no
 /* reduce motion (grown-ups setting): no bobbing or pulsing on the start screen and menus */
 body.reduce *, body.reduce *::before, body.reduce *::after { animation: none !important; transition: none !important; }
 .settings button.pic.off svg { opacity: 0.4; }
+/* notifications: the friendly question after the first win */
+.asknotes { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; background: rgba(60,40,20,0.35); touch-action: none; }
+.asknotes .panel { background: #fff8ea; border: 6px solid #6b3f2a; border-radius: 28px; padding: 3vh 4vh; display: flex; flex-direction: column; align-items: center; gap: 2vh; max-width: min(86vw, 620px); }
+.asknotes .bell { width: min(16vh, 110px); height: min(16vh, 110px); }
+.asknotes .btns { display: flex; gap: 4vh; }
+.asknotes .btns .pic { width: min(18vh, 110px); height: min(18vh, 110px); background: none; border: none; padding: 0; }
+.asknotes .btns .pic img { width: 100%; height: 100%; object-fit: contain; }
+.settings .notes-row { display: flex; gap: 1.5vh; align-items: center; justify-content: center; }
