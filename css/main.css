@@ -19,7 +19,7 @@ canvas#game { display: block; position: fixed; left: 0; top: 0; touch-action: no
 .settings .grown-area, .settings .confirm { display: flex; gap: 14px; }
 .settings .confirm { position: absolute; inset: 0; background: rgba(255,248,234,0.96); border-radius: 28px; align-items: center; justify-content: center; }
 /* start screen */
-.title { position: fixed; top: 0; bottom: 0; left: -300px; right: -300px; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2vh; background: radial-gradient(circle at 50% 40%, #fff8ea 0%, #f3e3c8 70%, #e9cfa6 100%); touch-action: none; user-select: none; }
+.title { position: fixed; top: 0; bottom: 0; left: -300px; right: -300px; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2vh; background: radial-gradient(circle at 50% 40%, #fff8ea 0%, #f3e3c8 70%); /* Stage 40: the edges are exactly the app background colour, so no strip ever shows by the camera notch */ touch-action: none; user-select: none; }
 .title-name { font: 800 min(9vh, 64px)/1.1 "Trebuchet MS", "Segoe UI", sans-serif; color: #6b3f2a; text-shadow: 0 4px 0 #fff, 0 6px 0 rgba(107,63,42,0.25); letter-spacing: 0.02em; text-align: center; }
 .title-logo { height: min(38vh, 300px); max-width: 80vw; object-fit: contain; pointer-events: none; filter: drop-shadow(0 6px 0 rgba(107,63,42,0.18)); }
 .title-friends { display: flex; align-items: flex-end; gap: 2vh; }
